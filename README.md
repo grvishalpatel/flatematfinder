@@ -29,16 +29,16 @@ A full-stack flatmate and roommate matchmaking web app, inspired by Shaadi.com's
 Students and working professionals often choose flatmates through random groups or brokers, knowing little about their habits. Flatmate Finder compares lifestyle as well as rent and location.
 
 ## ✨ Features
-These are the planned features. Tick each one once it works.
 
-- [ ] Email signup and login
-- [ ] Profile with photo, budget, location and lifestyle habits
-- [ ] Search filters: city, budget, gender, habits
-- [ ] Rule-based compatibility score
-- [ ] Send, accept or reject interest requests
-- [ ] Real-time chat after a mutual match
-- [ ] Block and report users
-- [ ] Responsive design
+
+ Email signup and login
+   Profile with photo, budget, location and lifestyle habits
+   Search filters: city, budget, gender, habits
+   Rule-based compatibility score
+ Send, accept or reject interest requests
+  Real-time chat after a mutual match
+  Block and report users
+Responsive design
 
 ## 🛠 Tech Stack
 | Layer | Technology |
